@@ -5,6 +5,11 @@
 
 ## Usage
 ```
+using jihadkhawaja.mobilechat.client.Interfaces;
+using jihadkhawaja.mobilechat.client.Services;
+using jihadkhawaja.mobilechat.client;
+```
+```
 //chat services
 builder.Services.AddScoped<IChatAuth, ChatAuthService>();
 builder.Services.AddScoped<IChatUser, ChatUserService>();
