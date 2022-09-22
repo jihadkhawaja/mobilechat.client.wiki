@@ -4,8 +4,6 @@
 - **dotnet 6.0 or above**
 
 ## Usage
-### Solution (.sln)
-- Inside the solution apply this command in the developer console in Visual Studio when you first launch the project or in a terminal inside project **src** folder root.
 ```
 //chat services
 builder.Services.AddScoped<IChatAuth, ChatAuthService>();
