@@ -15,5 +15,14 @@ builder.Services.AddMobileChatServices();
 ```
 ```
 //initialize chat service
-Initialize("your-hub-connection-url", "your-token");
+// leave token empty if you don't use authentication
+MobileChat.Initialize("your-hub-connection-url", "user-token");
+```
+```
+//connect to the server through SignalR chathub
+ConnectionCancellationTokenSource = new();
+if (await MobileChat.SignalR.Connect(ConnectionCancellationTokenSource))
+{
+    //client connected
+}
 ```
