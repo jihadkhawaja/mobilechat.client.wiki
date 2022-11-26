@@ -15,7 +15,7 @@ builder.Services.AddMobileChatServices();
 ```
 ```
 //initialize chat service
-// leave token empty if you don't use authentication
+//leave token empty if you don't use authentication
 MobileChat.Initialize("your-hub-connection-url", "user-token");
 ```
 ```
