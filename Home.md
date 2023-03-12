@@ -5,6 +5,7 @@
 
 ## Usage
 ```
+using jihadkhawaja.mobilechat.client.Services.Extension;
 using jihadkhawaja.mobilechat.client.Interfaces;
 using jihadkhawaja.mobilechat.client.Services;
 using jihadkhawaja.mobilechat.client;
